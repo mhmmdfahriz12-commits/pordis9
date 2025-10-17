@@ -1,0 +1,106 @@
+/* ==== Gaya Umum ==== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ==== MENU (frame atas) ==== */
+.menu-body {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 15px 0 5px 0;
+}
+
+h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+nav {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 0;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd60a;
+    text-shadow: 0 0 5px #fff;
+}
+
+/* ==== Halaman Home ==== */
+.home-body {
+    background: #f1f5f9;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 700px;
+    margin: auto;
+}
+
+.card h2 {
+    color: #0077b6;
+}
+
+/* ==== Halaman Profil ==== */
+.profil-body {
+    background: #fffaf0;
+    padding: 40px;
+}
+
+.profil-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 700px;
+    margin: auto;
+}
+
+.profil-card h2 {
+    color: #0096c7;
+}
+
+/* ==== Halaman Kontak ==== */
+.kontak-body {
+    background: #f8f9fa;
+    padding: 40px;
+}
+
+.contact-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-box h2 {
+    color: #0077b6;
+}
+
+.info {
+    margin-top: 15px;
+    line-height: 1.8;
+}
